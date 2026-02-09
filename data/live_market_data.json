@@ -1,0 +1,1 @@
+{"timestamp": "2026-02-09 18:30:48", "market_status": "OPEN", "quotes": {"NIFTY": {"price": 25867.3, "change": -0.08}, "VIX": {"price": 12.26, "change": 2.64}}, "tech_analysis": {"rsi": 55.53, "sma_50": "Above", "bb_status": "Normal", "signal": "BULLISH (Trend)", "signal_conf": "60%"}, "option_analysis": {}}

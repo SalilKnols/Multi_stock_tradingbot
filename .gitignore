@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+libs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (large, don't commit)
+data/*.parquet
+data/*.csv
+data/*.h5
+*.pkl
+*.pickle
+
+# Model files (large, consider Git LFS if needed)
+models/*.pth
+models/*.pt
+models/*.h5
+*.weights
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+backtest_results.txt
+
+# Artifacts (brain folder - keep structure but not content)
+.gemini/
